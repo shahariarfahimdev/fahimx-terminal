@@ -1,0 +1,42 @@
+{
+  "name": "fahimx-terminal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FahimX Terminal — Learn. Command. Build. Automate.",
+  "license": "MIT",
+  "author": "Shahariar Fahim",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @fahimx/web",
+    "dev:web": "npm run dev -w @fahimx/web",
+    "dev:desktop": "npm run dev -w @fahimx/desktop",
+    "build": "npm run build --workspaces --if-present",
+    "build:web": "npm run build -w @fahimx/web",
+    "build:desktop": "npm run build -w @fahimx/desktop",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "vitest run",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "test:e2e": "echo \"E2E tests not yet configured (planned: Playwright)\"",
+    "test:security": "vitest run tests/security",
+    "validate:content": "tsx scripts/validate-content.ts",
+    "docs:pdf": "tsx scripts/generate-guide-pdf.ts",
+    "package:windows": "npm run package -w @fahimx/desktop -- --win",
+    "package:mac": "npm run package -w @fahimx/desktop -- --mac",
+    "package:linux": "npm run package -w @fahimx/desktop -- --linux",
+    "verify": "npm run typecheck && npm run lint && npm run test && npm run build:web && npm run validate:content"
+  },
+  "devDependencies": {
+    "@types/pdfkit": "^0.17.7",
+    "pdfkit": "^0.21.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

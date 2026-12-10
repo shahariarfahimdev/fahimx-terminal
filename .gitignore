@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-electron/
+out/
+*.log
+.env
+.env.local
+.env.*.local
+!.env.example
+.DS_Store
+Thumbs.db
+coverage/
+playwright-report/
+test-results/
+release/
+*.tsbuildinfo
+.vercel/
