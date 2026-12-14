@@ -8,7 +8,7 @@ Honest list of what does NOT work yet. Nothing below is hidden; see ROADMAP.md f
 - **Sandbox command subset is limited.** Supported: `pwd, ls/dir, cd, mkdir, echo (with > and >>), cat/type, touch, rm, mv, cp, clear, help, git (init/add/commit/status/log/clone/push/pull/checkout/branch simulated), node/npm/python --version, whoami, hostname, uname, date, history`. Anything else returns "command not found".
 - **Git in the sandbox is simulated** — no real repository is created.
 - **AI assistant (offline)** uses rule matching + atlas search. It handles common intents but is not a general-purpose LLM. For open-ended prompts it falls back to the closest atlas entry or "no match".
-- **Gemini** requires `GEMINI_API_KEY` set on the Vercel project (or local `.env.local`). Without it, `/api/ai` returns 503 and the app continues with the offline assistant. Live Gemini calls have NOT been verified in this environment (no key provided).
+- **Gemini** is available through the optional server route `POST /api/ai`, which requires a server-side `GEMINI_API_KEY` and returns 503 without it. The Terminal page always uses the offline assistant, including when Gemini is selected in Settings. Live Gemini calls remain unverified.
 - **Multi-provider AI** (OpenAI/Anthropic/Ollama) — interfaces defined, adapters not implemented.
 - **Cloud Center** shows reference cards only; the browser cannot detect installed CLIs.
 - **No real Git operations, workspaces, snippets sync, automation workflows, or agent mode yet** (Phase 5+).

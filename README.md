@@ -2,9 +2,11 @@
 
 **Learn. Command. Build. Automate.**
 
-FahimX Terminal is an AI-native developer terminal and interactive command-learning platform by Shahariar Fahim. It combines a safe simulated terminal, a structured Command Academy, a searchable Command Atlas encyclopedia, interactive developer labs, a cross-shell command translator, and an offline-first AI command assistant — with a desktop edition (real shells via Electron + node-pty) on the roadmap.
+FahimX Terminal is a developer terminal and interactive command-learning platform by Shahariar Fahim. The browser app includes a simulated terminal, Command Academy, a searchable Command Atlas, practice labs, a cross-shell translator, and an offline command assistant. An experimental Electron build can open real local shells.
 
-> **Status: v0.1.0 — web foundation.** The browser app is fully functional with zero configuration. Desktop (native terminal) and hosted AI are in development. See [ROADMAP.md](ROADMAP.md) and [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md).
+**New to FahimX Terminal?** Run your first commands and find your next lesson. [User guide](docs/USER_GUIDE.md) · [Printable quick start](docs/FahimX-Terminal-Quick-Start.pdf) · [Live browser app](https://fahimx-terminal.vercel.app/)
+
+> **Project status.** The browser app runs without an API key. The desktop build is for development and has no published installer. See the [roadmap](ROADMAP.md) and [known limitations](KNOWN_LIMITATIONS.md).
 
 ## Quick start (web)
 
@@ -29,8 +31,8 @@ Requirements: Node.js 20+.
 | Theme engine (8 themes + accent picker) | Implemented |
 | Onboarding wizard | Implemented |
 | Offline AI command assistant (rule + atlas matching) | Implemented |
-| Gemini integration (server-side API route) | Implemented, needs `GEMINI_API_KEY` |
-| Desktop app: real shells via Electron + node-pty, shell/tool detection | Implemented (dev-verified; packaging pending) |
+| Gemini API route | Optional server endpoint. Live calls remain unverified. |
+| Desktop app with local shells and tool detection | Experimental Electron build. Published installers are unavailable. |
 | Multi-provider AI (OpenAI/Anthropic/Ollama) | Planned |
 
 ## Repository layout
@@ -63,12 +65,12 @@ vercel        # preview
 vercel --prod # production
 ```
 
-Set `GEMINI_API_KEY` in project env vars to enable the hosted assistant (optional — the app works without it).
+An optional `POST /api/ai` endpoint can use `GEMINI_API_KEY` from your Vercel environment. The Terminal page uses the offline assistant independently of that endpoint.
 
 ## Security
 
 - No secrets in the client bundle; AI keys are server-side only.
-- Commands are risk-classified locally before any execution; AI output is never auto-executed.
+- Review assistant suggestions before running them. Commands typed into the desktop Native terminal execute in your real shell.
 - See [SECURITY.md](SECURITY.md).
 
 ## Contributing

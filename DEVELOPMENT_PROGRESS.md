@@ -1,6 +1,6 @@
 # Development Progress — FahimX Terminal
 
-_Last updated: 2026-12-09_
+_Last updated: 2026-12-14_
 
 ## Status: Phase 1 (v0.1 web foundation) — implemented, verification in progress
 
@@ -45,6 +45,11 @@ _Last updated: 2026-12-09_
 - [ ] Packaged installer (electron-builder + node-pty ABI rebuild) — unverified, needs Windows runner
 - [ ] Live Gemini call — requires GEMINI_API_KEY; code path untested live
 - [ ] Playwright E2E — not configured
+
+## User guide (2026-12-14)
+
+- Added a [user guide](docs/USER_GUIDE.md) with a live browser exercise, a screenshot, and separate instructions for the experimental Electron build.
+- Linked the guide from the README and clarified which assistant the current Terminal page uses.
 
 ## Known blockers
 

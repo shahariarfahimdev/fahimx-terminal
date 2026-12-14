@@ -2,6 +2,13 @@
 
 All notable changes to FahimX Terminal are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/); versioning is SemVer.
 
+## [Unreleased]
+
+### Documentation
+
+- Added a beginner-friendly [user guide](docs/USER_GUIDE.md) and [printable quick start](docs/FahimX-Terminal-Quick-Start.pdf) with a verified browser exercise, feature navigation, and local development instructions.
+- Clarified browser simulation, native terminal execution, and the distinction between the offline assistant and the optional Gemini endpoint.
+
 ## [0.2.0-dev] — 2026-12-10
 
 ### Added

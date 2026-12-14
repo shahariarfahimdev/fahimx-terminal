@@ -2,6 +2,12 @@
 
 _Run on: Windows 11, Node v24.19.0, npm 11.17.0, 2026-12-09_
 
+## User guide verification (2026-12-14)
+
+- `npm run verify` passed on Windows with Node 24.19.0 and npm 11.17.0. It checked types, lint, 36 unit tests, the production web build, 80 command entries, and three courses.
+- In an isolated Chromium session, the public Vercel app completed onboarding and the six-command exercise in the [user guide](docs/USER_GUIDE.md). Academy courses, navigation, and an offline assistant card rendered without page errors.
+- Repository-relative guide links and documented npm scripts were checked. All three pages of the printable quick start were rendered and inspected.
+
 ## Automated tests (Vitest) — ALL PASS
 
 ```
